@@ -1,23 +1,23 @@
 title: Tutorial
 ---
-*Du öffnest deine schweren Augen und reibst sie mit beiden Händen*
-Du: Wo zur Hölle bin ich?!
+*Du öffnest deine schweren Augen und reibst sie mit beiden Händen* Um im Dialog weiter zu kommen, drücke ‚Leertaste‘.
+Du: [i]Wo zur Hölle bin ich?![/i]
 *Du blickst an dir herunter* ... du trägst bequeme Kleidung. Dein Körper kommt dir vertraut vor... doch sonst herrscht in deinem Kopf seltsame Leere.
 Auch mit einiger Anstrengung kannst du dir einfach keinen Reim aus deiner Lage machen, geschweige denn dir erklären, wo du bist.
-Du: Mein Name... muss... Maigo sein!
-Maigo: Wenigstens... fällt mir mein Name ein. Ich sollte ein paar Schritte laufen, vielleicht kann ich mich dann orientieren.
+Du: [i]Mein Name... muss... Maigo sein![/i]
+Maigo: [i]Wenigstens... fällt mir mein Name ein. Ich sollte ein paar Schritte laufen, vielleicht kann ich mich dann orientieren.[/i]
 Mit ‚W‘ ‚A‘ ‚S‘ ‚D‘ bewegst du dich.
 ===
 
 title: Tutorial_Crouch
 ---
-Maigo: Die Säulen sind umgestürzt... Ich sollte versuchen unter der Säule durchzukrabbeln.
+Maigo: [i]Die Säulen sind umgestürzt... Ich sollte versuchen unter der Säule durchzukrabbeln.[/i]
 Mit ‚C‘ kannst du dich ducken.
 ===
 
 title: Tutorial_Jump
 ---
-Maigo: Noch eine umgestürzte Säule, da ist nur kein Platz für mich zum krabbeln, ich muss wohl darüberspringen.
+Maigo: [i]Noch eine umgestürzte Säule, da ist nur kein Platz für mich zum krabbeln, ich muss wohl darüberspringen.[/i]
 Mit ‚Leertaste‘ springst du.
 ===
 
@@ -31,7 +31,7 @@ title: Tutorial_Rage_Mask
 ---
 <<add_charge 0>>
 Als du die Maske aufhebst, durchfährt dich ein warmes Gefühl, das dir in den Kopf steigt..., du spürst Wut in dir. Aber auch einen Drang, zur Tat zu schreiten.
-Maigo: Wenn ich die Maske aufsetze, fühle ich mich so als könnte ich durch Wände brechen und anderen Angst einjagen.
+Maigo: [i]Wenn ich die Maske aufsetze, fühle ich mich so als könnte ich durch Wände brechen und anderen Angst einjagen.[/i]
 Mit ‚1‘ setzt du die Maske auf.
 ===
 
@@ -39,37 +39,37 @@ title: Tutorial_Joy_Mask
 ---
 <<add_charge 1>>
 Du hebst die Maske auf... du spürst Gänsehaut an deinem ganzen Körper. Du musst plötzlich Lächeln. Ein Energieschub durchfährt dich.
-Maigo: Wenn ich die Maske aufsetze, dann fühle ich mich so leicht und voller Energie, als könnte ich überall hin und alles sehen.
+Maigo: [i]Wenn ich die Maske aufsetze, dann fühle ich mich so leicht und voller Energie, als könnte ich überall hin und alles sehen.[/i]
 Mit ‚2‘ setzt du die Maske auf.
 ===
 
 title: Tutorial_NPC
 ---
 Mit ‚F‘ sprichst du jemanden an.
-Maigo: Ich sollte mir alles aufschreiben, damit ich nichts vergesse.
-Mit ‚L‘ öffnest du den Dialogverlauf.
+Maigo: [i]Ich sollte mir alles aufschreiben, damit ich nichts vergesse.[/i]
+Mit ‚L‘ öffnest und schließt du den Dialogverlauf.
 ===
 
 title: First_Daichi
 ---
-Maigo: Ich sollte vielleicht zuerst mit dem Mann hier im Raum sprechen.
+Maigo: [i]Ich sollte vielleicht zuerst mit dem Mann hier im Raum sprechen.[/i]
 ===
 
 title: Firefly_Barrier
 ---
-Maigo: Ich habe noch nicht genug Glühwürmchen gefangen.
-Maigo: Sollte ich trotzdem jetzt schon nach Hause?
+Maigo: [i]Ich habe noch nicht genug Glühwürmchen gefangen.[/i]
+Maigo: [i]Sollte ich trotzdem jetzt schon nach Hause?[/i]
 -> Nein
-	Maigo: Dieses Mal werde ich mehr haben als Daichi!
+	Maigo: [i]Dieses Mal werde ich mehr haben als Daichi![/i]
 -> Ja
-	Maigo: Vielleicht schlage ich seinen Rekord später nochmal.
+	Maigo: [i]Vielleicht schlage ich seinen Rekord später nochmal.[/i]
 	<<destroy_firefly_manager>>
 	<<jump Way_Home>>
 ===
 
 title: Way_Home
 ---
-Maigo: Auf nach Hause über die Abkürzung durch den Wald!
+Maigo: [i]Auf nach Hause über die Abkürzung durch den Wald![/i]
 ===
 
 title: Trigger_Dog
@@ -87,12 +87,12 @@ Daichi: Der Fluß ist deine Rettung, aber die Strömung stark genug um dir neue 
 
 title: First_Hikari
 ---
-Maigo: Ich sollte vielleicht zuerst mit dem Mädchen hier im Raum sprechen.
+Maigo: [i]Ich sollte vielleicht zuerst mit dem Mädchen hier im Raum sprechen.[/i]
 ===
 
 title: Labyrinth_Exit
 ---
-Maigo: Ich habe Hikari noch nicht gefunden. Ich kann hier noch nicht raus!
+Maigo: [i]Ich habe Hikari noch nicht gefunden. Ich kann hier noch nicht raus![/i]
 ===
 
 title: End
@@ -100,33 +100,33 @@ title: End
 <<declare $identity = 0>>
 
 Du wachst in einem hellen, weißen Raum auf. Es riecht nach Krankenhaus. Alles verschwommen, dein Schädel dröhnt. Du reibst dir die Augen.
-Eine junge Frau hält deine Hand, schaut dich überrascht an und wischt sie die Tränen aus den Augen.
-Ichika: Mein Gott! Du bist erwacht! *sie schluchzt und legt ihren Kopf auf deine Brust*
+Eine junge Frau hält deine Hand, schaut dich überrascht an und wischt sich die Tränen aus den Augen.
+Frau: Mein Gott! Du bist erwacht! *sie schluchzt und legt ihren Kopf auf deine Brust*
 : Du spürst ihre warme Berührung und dir steigen Tränen in die Augen. Du schließt die Augen und dir wird klar:
 <<if number($identity) > 80>>
-	Ichika, wie ich ihre Umarmung vermisste... ich erinnere mich! Mein Name ist Satoru. Ich bin nicht mehr ‚Maigo‘, ein Verlorener. Als Maigo erkämpfte ich mir einen Weg an die Oberfläche.
-	Ein Kampf um meine Identität, um meine Erinnerungen. Jetzt bin ich hier, doch so viele Tränen wurden meinetwegen vergossen.
-	Meine Leidenschaft für schnelle Motorräder muss zu einem schweren Unfall und einer Amnesie geführt haben, da bin ich mir sicher.
-	Ichika hat immer gepredigt ich solle doch nicht so schnell fahren. Am Ende hatte sie wieder recht.
-	Doch obwohl ich die ganze Zeit hier in diesem Bett lag, werde ich das Gefühl nicht los, dass ich auf einer anderen Ebene... irgendwo in meinem Kopf... für dieses Erwachen alles gegeben habe.
-	Über all das zuletzt Erlebte auf dieser Ebene hängt ein Schleier... es engleitet mir schon wie bei einem Traum.
-	Doch am Ende waren es wohl all diese Prüfungen, Spiegel meiner Vergangenheit, die mich Schritt für Schritt zurückführten.
-	Daichi, Hikari, Ichika... sie haben mich begleitet und an mich geglaubt. Was wäre ich nur ohne meine Liebsten?
+	[i]Ichika, wie ich ihre Umarmung vermisste... ich erinnere mich! Mein Name ist Satoru. Ich bin nicht mehr ‚Maigo‘, ein Verlorener. Als Maigo erkämpfte ich mir einen Weg an die Oberfläche.[/i]
+	[i]Ein Kampf um meine Identität, um meine Erinnerungen. Jetzt bin ich hier, doch so viele Tränen wurden meinetwegen vergossen.[/i]
+	[i]Meine Leidenschaft für schnelle Motorräder muss zu einem schweren Unfall und einer Amnesie geführt haben, da bin ich mir sicher.[/i]
+	[i]Ichika hat immer gepredigt ich solle doch nicht so schnell fahren. Am Ende hatte sie wieder recht.[/i]
+	[i]Doch obwohl ich die ganze Zeit hier in diesem Bett lag, werde ich das Gefühl nicht los, dass ich auf einer anderen Ebene... irgendwo in meinem Kopf... für dieses Erwachen alles gegeben habe.[/i]
+	[i]Über all das zuletzt Erlebte auf dieser Ebene hängt ein Schleier... es engleitet mir schon wie bei einem Traum.[/i]
+	[i]Doch am Ende waren es wohl all diese Prüfungen, Spiegel meiner Vergangenheit, die mich Schritt für Schritt zurückführten.[/i]
+	[i]Daichi, Hikari, Ichika... sie haben mich begleitet und an mich geglaubt. Was wäre ich nur ohne meine Liebsten?[/i]
 <<elseif number($identity) > 15>>
-	Diese Frau kommt mir seltsam vertraut vor. Ich glaube sie heißt Ichika. Es fühlt sich an wie aus einem Traum zu erwachen, sie kam auch darin vor.
-	Ich glaube sie hat etwas mit meinem Erwachen zu tun. Ich habe dort noch zwei andere Vertraute gesehen, die mir halfen.
-	Vielleicht sind Sie, Daichi und Hikari, diejenigen die mir halfen zu erwachen...
-	Warum bin ich in diesem Krankenhaus? Warum fühle ich mich so verbunden mit dem Verlorenen aus meinem ‚Traum‘, mit ‚Maigo‘?
-	Ich werde nach Antworten suchen und ich werde sie finden.
+	[i]Diese Frau kommt mir seltsam vertraut vor. Ich glaube sie heißt Ichika. Es fühlt sich an wie aus einem Traum zu erwachen, sie kam auch darin vor.[/i]
+	[i]Ich glaube sie hat etwas mit meinem Erwachen zu tun. Ich habe dort noch zwei andere Vertraute gesehen, die mir halfen.[/i]
+	[i]Vielleicht sind Sie, Daichi und Hikari, diejenigen die mir halfen zu erwachen...[/i]
+	[i]Warum bin ich in diesem Krankenhaus? Warum fühle ich mich so verbunden mit dem Verlorenen aus meinem ‚Traum‘, mit ‚Maigo‘?[/i]
+	[i]Ich werde nach Antworten suchen und ich werde sie finden.[/i]
 <<else>>
-	Diese Frau muss mir sehr nah stehen. Sonst würde sie sich doch nicht so freuen mich zu sehen.
-	Was hat mich in dieses Krankenhaus gebracht? Warum schwirrt mir ‚Maigo‘ im Kopf herum? Was für ein seltsamer Name.
-	Alles fühlt sich an wie in einem Traum. Diese Erinnerungen, diese Aufgaben die ich meisterte. Das müssen Szenen aus meinem Leben gewesen sein. Warum fühlen sie sich dann so fremd an?
-	Ich hoffe mithilfe dieser Frau werde ich es schaffen können ins Leben zurückzukommen. Ich muss verstehen, wer ich bin und was mich hierherbrachte.
+	[i]Diese Frau muss mir sehr nah stehen. Sonst würde sie sich doch nicht so freuen mich zu sehen.[/i]
+	[i]Was hat mich in dieses Krankenhaus gebracht? Warum schwirrt mir ‚Maigo‘ im Kopf herum? Was für ein seltsamer Name.[/i]
+	[i]Alles fühlt sich an wie in einem Traum. Diese Erinnerungen, diese Aufgaben die ich meisterte. Das müssen Szenen aus meinem Leben gewesen sein. Warum fühlen sie sich dann so fremd an?[/i]
+	[i]Ich hoffe mithilfe dieser Frau werde ich es schaffen können ins Leben zurückzukommen. Ich muss verstehen, wer ich bin und was mich hierherbrachte.[/i]
 <<endif>>
 ===
 
 title: Repeatablity
 ---
-Da könnte vielleicht noch mehr sein, dass ich wissen könnte...
+[i]Da könnte vielleicht noch mehr sein, dass ich wissen könnte...[/i]
 ===

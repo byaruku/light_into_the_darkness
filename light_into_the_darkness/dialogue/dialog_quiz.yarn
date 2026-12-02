@@ -14,17 +14,17 @@ title: StartQuiz
 <<declare $answer = 0>>
 <<declare $selected = -1>>
 
-Ichika: {$line0}
+Frau: {$line0}
 <<if $line1 neq "text">>
-	Ichika: {$line1}
+	Frau: {$line1}
 	<<if $line2 neq "text">>
-		Ichika: {$line2}
+		Frau: {$line2}
 		<<if $line3 neq "text">>
-			Ichika: {$line3}
+			Frau: {$line3}
 			<<if $line4 neq "text">>
-				Ichika: {$line4}
+				Frau: {$line4}
 				<<if $line5 neq "text">>
-					Ichika: {$line5}
+					Frau: {$line5}
 				<<endif>>
 			<<endif>>
 		<<endif>>
@@ -47,10 +47,10 @@ Ichika: {$line0}
 title: Result
 ---
 <<if $selected is $answer>>
-	Ichika: Das ist richtig.
+	Frau: Das ist richtig.
 	<<add_identity 2>>
 <<else>>
-	Ichika: Leider falsch.
+	Frau: Leider falsch.
 <<endif>>
 
 <<set $line0 = "text">>
