@@ -1,7 +1,7 @@
 extends Node2D
 
-@export var min_pause := 30.0
-@export var max_pause := 300.0
+@export var min_pause := 10.0
+@export var max_pause := 90.0
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 

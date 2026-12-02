@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://ds065xv5pumhs"]
+
+[ext_resource type="Script" uid="uid://btmddsm6dut7" path="res://assets/resources/lotus_leaf.gd" id="1_h45fv"]
+[ext_resource type="Texture2D" uid="uid://bawg40qfw4qfn" path="res://assets/art/environment/lotus_leafs.png" id="2_htlue"]
+
+[sub_resource type="Animation" id="Animation_ty6nv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_m1e66"]
+resource_name = "lotus"
+length = 2.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [2, 6, 2, 10, 2]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_epa7u"]
+_data = {
+&"RESET": SubResource("Animation_ty6nv"),
+&"lotus": SubResource("Animation_m1e66")
+}
+
+[node name="Lotus" type="Node2D" unique_id=161805735]
+script = ExtResource("1_h45fv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1278804644]
+texture = ExtResource("2_htlue")
+hframes = 4
+vframes = 3
+frame = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=275358777]
+libraries/ = SubResource("AnimationLibrary_epa7u")
