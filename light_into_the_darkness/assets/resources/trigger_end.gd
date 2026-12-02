@@ -17,7 +17,7 @@ func _on_body_entered(body: Node2D) -> void:
 		
 		IdentityManager.show_progress(true)
 		
-		if yarn != "":
+		if IdentityManager.current_identity != IdentityManager.max_identity && yarn != "":
 			DialogueManager.start_dialogue(yarn)
 			await DialogueManager.on_dialog_finished
 		
