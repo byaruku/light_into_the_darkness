@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Licht ins Dunkel"
+config/version="0.1.15"
 run/main_scene="uid://da3oy4aylmnrb"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/bg_color=Color(0.078431375, 0.0627451, 0.07450981, 1)
@@ -27,11 +28,11 @@ buses/default_bus_layout="uid://du3u8jfqcfu7f"
 YarnSpinner="*uid://bhiw7fae5n1e8"
 Fader="*uid://2xchwovf1ssg"
 CutsceneManager="*uid://bsbmf87v385du"
-PauseManager="*uid://dmgqceknk860s"
 IdentityManager="*uid://boxbqj8s17sdq"
 ClouManager="*uid://dqt0c7f2pf61m"
 DialogLogManager="*uid://cym8jw6keymx1"
 DialogueManager="*uid://dmdkk8dsyslgh"
+PauseManager="*uid://dmgqceknk860s"
 SettingsManager="*uid://b82q8g3eclqyi"
 AudioManager="*uid://ygpcmo4uac0l"
 CameraManager="*uid://ca0mnj1ugq4j2"
@@ -161,6 +162,10 @@ dialog_log={
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":76,"key_label":0,"unicode":108,"location":0,"echo":false,"script":null)
 ]
 }
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://dialogue/game_dialogue.de.translation", "res://dialogue/game_dialogue.en.translation")
 
 [layer_names]
 
